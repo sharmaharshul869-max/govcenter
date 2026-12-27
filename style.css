@@ -1,0 +1,410 @@
+/* ===========================
+   GENERAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 60px;
+
+    background:#0d47a1;
+    color:white;
+
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.15);
+
+}
+
+.logo{
+
+    font-size:24px;
+    font-weight:700;
+
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+
+    margin-left:25px;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    color:#ffd54f;
+
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+
+    text-align:center;
+
+    padding:90px 20px;
+
+    color:white;
+
+    background:linear-gradient(135deg,#1565c0,#42a5f5);
+
+}
+
+.hero h1{
+
+    font-size:48px;
+
+    margin-bottom:15px;
+
+}
+
+.hero p{
+
+    font-size:20px;
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+/* ===========================
+   SEARCH
+=========================== */
+
+.search-section{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin:40px 20px;
+
+}
+
+.search-box{
+
+    display:flex;
+
+    align-items:center;
+
+    width:70%;
+    max-width:750px;
+
+    background:white;
+
+    border-radius:40px;
+
+    border:2px solid #1565c0;
+
+    padding:14px 20px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.search-box span{
+
+    font-size:24px;
+
+    margin-right:10px;
+
+}
+
+.search-box input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    font-size:18px;
+
+    background:transparent;
+
+}
+
+/* ===========================
+   SECTIONS
+=========================== */
+
+.container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:40px 0;
+
+}
+
+.container h2{
+
+    text-align:center;
+
+    color:#0d47a1;
+
+    margin-bottom:35px;
+
+    font-size:34px;
+
+}
+
+/* ===========================
+   GRID
+=========================== */
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+}
+
+/* ===========================
+   CARDS
+=========================== */
+
+.card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.18);
+
+}
+
+.card h3{
+
+    color:#0d47a1;
+
+    margin-bottom:12px;
+
+}
+
+.card p{
+
+    line-height:1.6;
+
+    margin-bottom:18px;
+
+}
+
+.card a{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:#1565c0;
+
+    color:white;
+
+    padding:10px 20px;
+
+    border-radius:8px;
+
+    transition:.3s;
+
+}
+
+.card a:hover{
+
+    background:#0d47a1;
+
+}
+
+/* ===========================
+   CHATBOT
+=========================== */
+
+#chatbot{
+
+    text-align:center;
+
+    background:white;
+
+    padding:60px 20px;
+
+    margin-top:50px;
+
+}
+
+#chatbot h2{
+
+    color:#0d47a1;
+
+    margin-bottom:15px;
+
+}
+
+#chatbot p{
+
+    margin-bottom:25px;
+
+}
+
+#chatbot-box{
+
+    width:80%;
+
+    max-width:900px;
+
+    height:420px;
+
+    margin:auto;
+
+    border:3px dashed #1565c0;
+
+    border-radius:15px;
+
+    background:#eef5ff;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+#chatbot-box h3{
+
+    color:#1565c0;
+
+    margin-bottom:15px;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    margin-top:40px;
+
+    background:#0d47a1;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+header{
+
+    flex-direction:column;
+
+    padding:20px;
+
+}
+
+nav{
+
+    margin-top:15px;
+
+}
+
+nav a{
+
+    display:inline-block;
+
+    margin:8px;
+
+}
+
+.hero h1{
+
+    font-size:34px;
+
+}
+
+.hero p{
+
+    font-size:17px;
+
+}
+
+.search-box{
+
+    width:95%;
+
+}
+
+.container{
+
+    width:95%;
+
+}
+
+#chatbot-box{
+
+    width:95%;
+    height:350px;
+
+}
+
+}
